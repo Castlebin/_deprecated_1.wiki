@@ -1,1 +1,1 @@
-京东茅台抢购
+deprecated
